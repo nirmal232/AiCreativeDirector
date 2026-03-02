@@ -1,0 +1,10 @@
+.kiro/
+.env
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+data/
+examples/output.png
+examples/demo_output/
+.DS_Store
